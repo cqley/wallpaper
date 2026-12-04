@@ -29,6 +29,7 @@
 | <img src="pictures/9md3kd.png" width="400"> | <img src="pictures/0wvm5q.jpg" width="400"> |
 | <img src="pictures/j365lw.png" width="400"> | <img src="pictures/weom5x.jpg" width="400"> |
 | <img src="pictures/4xleko.jpg" width="400"> | <img src="pictures/k87d5q.jpg" width="400"> |
+| <img src="pictures/0j2z85.png" width="400"> | <img src="pictures/" width="400"> |
 
 ```
 curl -s https://raw.githubusercontent.com/cqley/wallpapers/refs/heads/main/install.sh | bash
