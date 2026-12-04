@@ -1,5 +1,3 @@
-# wallpapers
-
 | | |
 |:-:|:-:|
 | <img src="pictures/4v3yzp.png" width="400"> | <img src="pictures/k82oq6.jpg" width="400"> |
