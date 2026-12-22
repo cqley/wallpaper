@@ -1,6 +1,4 @@
-most wallpapers are from wallhaven.cc
-
-people i took wallpapers from:
+- https://wallhaven.cc
 - https://github.com/uint23/uint23
 - ttps://gitlab.com/murog/wallpapers
 - https://git.divine.gift/adok/wallpaper-collection
