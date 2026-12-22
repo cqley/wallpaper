@@ -24,6 +24,7 @@
 | <img src="pictures/m5k9p2.png" width="400"> | <img src="pictures/j2v6z3.png" width="400"> | <img src="pictures/jx639q.png" width="400"> |
 | <img src="pictures/5g9p88.png" width="400"> | <img src="pictures/cl8f0b.png" width="400"> | <img src="pictures/d9iizf.jpg" width="400"> |
 | <img src="pictures/c7m4v9.png" width="400"> | <img src="pictures/zp8oqo.png" width="400"> | <img src="pictures/xejuzu.png" width="400"> |
+| <img src="pictures/ls120g.jpg" width="400"> | <img src="pictures/" width="400"> | <img src="pictures/" width="400"> |
 
 ```
 curl -s https://raw.githubusercontent.com/cqley/wallpapers/refs/heads/main/install.sh | bash
